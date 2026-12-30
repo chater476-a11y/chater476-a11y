@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Chatar Bhuj 👋
 
-<!--
-**chater476-a11y/chater476-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web Developer & Designer at Vector Digital**, based in Pakistan. I build clean, responsive websites and help businesses present their services professionally online. Open to remote web development and WordPress work.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+- JavaScript
+- WordPress
+- Web Design
+- Landing Page Design & Development
+- Website Redesign
+
+## 💼 Services
+
+- Business and portfolio websites
+- WordPress website development and customization
+- High-converting landing pages
+- Website redesign and layout improvements
+- Responsive design for mobile, tablet, and desktop
+
+## 🌐 Website
+
+[vdigital.weblitex.com](https://vdigital.weblitex.com/)
+
+## 📂 Featured Project
+
+- [MyPortfolio](https://github.com/chater476-a11y/MyPortfolio)
+
+## 📫 Contact
+
+- Email: [chater476@gmail.com](mailto:chater476@gmail.com)
+- Website: [https://vdigital.weblitex.com/](https://vdigital.weblitex.com/)
